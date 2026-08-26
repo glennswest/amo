@@ -1,5 +1,27 @@
 # AMO - Associate Manager Operator
 
+> # ⚠️ OBSOLETE — DO NOT USE
+>
+> **This project is obsolete and is not maintained.** Identity management for
+> the platform is [**irondirectory**](https://github.com/glennswest/irondirectory)
+> — an AD-compatible identity provider in Rust: LDAP v3 with AD schema, a
+> Kerberos V KDC, DNS SRV autodiscovery, SID/RID and security descriptors, PAC,
+> DCE/RPC, and a FIPS OAuth2/OIDC authorization server, on a dedicated fastetcd
+> cluster.
+>
+> Certificate issuance, renewal and trust distribution — including the
+> credential vault role AMO described — belong to
+> [**stormcert**](https://github.com/glennswest/stormcert).
+>
+> **Anything depending on AMO should be repointed at irondirectory.** Known
+> dependant: [`cloudid`](https://github.com/glennswest/cloudid), which resolves
+> users, groups and SSH keys through AMO over NATS.
+>
+> Everything below this notice describes the abandoned design and is retained
+> for reference only.
+
+---
+
 Multi-cluster, multi-org user identity and access management with native LDAP server.
 
 ## Overview
